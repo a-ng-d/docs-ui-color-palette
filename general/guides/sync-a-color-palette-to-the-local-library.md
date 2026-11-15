@@ -7,8 +7,8 @@ icon: arrows-rotate-reverse
 
 # Sync a color palette to the local library
 
-{% hint style="success" %}
-Synchronizing a palette with your design tool's local library (styles, variables, or tokens) is free on every plan.
+{% hint style="info" %}
+Synchronizing with your design tool's local library (styles, variables, or tokens) is a <mark style="color:yellow;">`/pro`</mark> feature. On the <mark style="color:yellow;">`/basic`</mark> plan, each sync is paid with your monthly credits — 2 cdts per style, 4 cdts per variable and mode, 4 cdts per token, counting only what was created, updated, or deleted. See [Understanding free and Pro](https://docs.ui-color-palette.com/introduction/free-and-pro#usage-credits-on-the-free-plan).
 {% endhint %}
 
 Once a palette is finished, it's still just data living inside `UI Color Palette` until it becomes something your design tool's components can actually reference — a style, a variable, or a design token. Syncing pushes every shade/tint from the palette into your design tool's own local library, so the rest of your design system (and, on some platforms, your whole team via a published library) can use them like any other native color asset.

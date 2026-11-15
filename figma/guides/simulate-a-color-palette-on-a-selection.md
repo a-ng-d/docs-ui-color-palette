@@ -7,8 +7,8 @@ icon: wand-magic-sparkles
 
 # Simulate a color palette on a selection
 
-{% hint style="danger" %}
-Simulating a color palette on a selection is only available on the <mark style="color:yellow;">`/pro`</mark> plan.
+{% hint style="info" %}
+Simulating a color palette on a selection is a <mark style="color:yellow;">`/pro`</mark> feature. On the <mark style="color:yellow;">`/basic`</mark> plan, it's paid with your monthly credits — 2 cdts per layer whose color actually changes; an empty selection or unchanged layers cost nothing. See [Understanding free and Pro](https://docs.ui-color-palette.com/introduction/free-and-pro#usage-credits-on-the-free-plan).
 {% endhint %}
 
 {% stepper %}

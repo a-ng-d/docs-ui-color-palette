@@ -191,8 +191,10 @@ You can customize the foreground colors to simulate contrast between the color s
 
 The contrast scores will help you achieve sufficient readability of the information on the foreground. [`APCA`](../glossary.md#apca) is a powerful tool that indicates the minimum typographic contrast needed for effective readability.
 
+When you hover a shade/tint, its scores turn into their detailed reading: the [`WCAG 2.1`](../glossary.md#wcag-2.1) grade (A, AA, or AAA) and the minimum recommended usage according to [`APCA`](../glossary.md#apca). A label that doesn't fit its cell is shortened with an ellipsis, so the grid never moves under your pointer. This detailed reading belongs to the contrast report, so it follows the same plan.
+
 {% hint style="danger" %}
-Showing intervals, filtering and consulting contrast report are only available on the <mark style="color:yellow;">`/pro`</mark> plan.
+Showing intervals, filtering, the detailed scores on hover, and consulting the contrast report are only available on the <mark style="color:yellow;">`/pro`</mark> plan.
 {% endhint %}
 
 The interval calculates the difference between the minimum and maximum scores in a given stop. This allows you to adjust the color scale to achieve a perfectly harmonious color palette.

@@ -7,8 +7,8 @@ icon: arrows-rotate-reverse
 
 # Sync a color palette to the local library
 
-{% hint style="success" %}
-Synchronizing with styles and variables is free on every plan.
+{% hint style="info" %}
+Synchronizing with styles and variables is a <mark style="color:yellow;">`/pro`</mark> feature. On the <mark style="color:yellow;">`/basic`</mark> plan, each sync is paid with your monthly credits — 2 cdts per style and 4 cdts per variable, counting only what was created, updated, or deleted. See [Understanding free and Pro](https://docs.ui-color-palette.com/introduction/free-and-pro#usage-credits-on-the-free-plan).
 {% endhint %}
 
 {% stepper %}

@@ -7,8 +7,8 @@ icon: file-lines
 
 # Generate a color palette documentation
 
-{% hint style="danger" %}
-Generating the palette documentation — and everything around it (updating, opening, and restoring a palette from a document) — is only available on the <mark style="color:yellow;">`/pro`</mark> plan.
+{% hint style="info" %}
+Generating and updating the palette documentation are <mark style="color:yellow;">`/pro`</mark> features. On the <mark style="color:yellow;">`/basic`</mark> plan, they're paid with your monthly credits, per source color and color mode laid out: 4 cdts for a simple palette, 6 for a detailed palette, and 8 for a color sheet — an update costs the same as its document type. Restoring a palette from a document stays <mark style="color:yellow;">`/pro`</mark> only. See [Understanding free and Pro](https://docs.ui-color-palette.com/introduction/free-and-pro#usage-credits-on-the-free-plan).
 {% endhint %}
 
 {% stepper %}

@@ -6,8 +6,8 @@ icon: ballot-check
 
 You can configure your `Preferences` in the <i class="fa-user">:user:</i> `User menu`.
 
-{% hint style="success" %}
-The synchronization behavior preferences (deep sync of styles, variables, and tokens) are free on every plan, like the synchronization itself.
+{% hint style="info" %}
+The synchronization behavior preferences (deep sync of styles, variables, and tokens) follow the synchronization itself: a <mark style="color:yellow;">`/pro`</mark> feature, available on the <mark style="color:yellow;">`/basic`</mark> plan as long as you have credits left. See [Understanding free and Pro](https://docs.ui-color-palette.com/introduction/free-and-pro#usage-credits-on-the-free-plan).
 {% endhint %}
 
 The preferences available depend on which local library mechanisms your platform supports (see [Sync a color palette to the local library](../guides/sync-a-color-palette-to-the-local-library.md)):

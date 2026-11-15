@@ -22,6 +22,14 @@ A color system is an architecture in which each color serves a particular purpos
 
 </details>
 
+<details>
+
+<summary>Credits (cdts)</summary>
+
+The monthly allowance of the free `/basic` plan, shown as `cdts`: 500 cdts renewed every month. Actions that write into your file or call the AI — syncing styles, variables, or tokens, generating or updating the documentation, simulating the palette on a selection, and generating colors with AI — are paid by what they actually produce. Credits are unlimited on `/pro`. See [Understanding free and Pro](introduction/free-and-pro.md#usage-credits-on-the-free-plan).
+
+</details>
+
 ## Color spaces gamuts
 
 <details>

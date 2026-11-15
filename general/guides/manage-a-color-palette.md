@@ -27,7 +27,7 @@ An acknowledgment is appointed if the color shade/tint is close to the source co
 Click on the range to add a new stop. Select a stop, then press `Backspace ⌫` to remove it. The stops are renamed to keep a consistent order.
 
 {% hint style="info" %}
-Adding or removing only works in the `Custom` preset, up to 6 stops on the <mark style="color:yellow;">`/basic`</mark> plan and 24 on the <mark style="color:yellow;">`/pro`</mark> plan.
+Adding or removing only works in the `Custom` preset, up to 8 stops on the <mark style="color:yellow;">`/basic`</mark> plan and 24 on the <mark style="color:yellow;">`/pro`</mark> plan.
 {% endhint %}
 {% endstep %}
 

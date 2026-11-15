@@ -12,9 +12,9 @@ The `/basic` vs `/pro` split — what's free, what needs a subscription, and why
 
 | Item                       | `/basic` | `/pro`    |
 | -------------------------- | -------- | --------- |
-| Palettes per document      | 1        | Unlimited |
+| Palettes per document      | 3        | Unlimited |
 | Source colors              | 5        | Unlimited |
-| Stops in a `Custom` set    | 6        | 24        |
+| Stops in a `Custom` set    | 8        | 24        |
 | Color modes                | 2        | Unlimited |
 
 {% hint style="info" %}
@@ -23,11 +23,14 @@ Unlike Figma and Penpot (which scope palettes **per page**), Framer scopes palet
 
 ## Synchronization
 
-Syncing with your Framer library is free: [sync with the color styles](../guides/sync-a-color-palette-to-the-local-library.md).
+Syncing with your Framer library, generating the palette documentation, and simulating the palette on a selection are `/pro` features. On `/basic`, you can still use them, paid with your monthly credits — see [Usage — credits on the free plan](https://docs.ui-color-palette.com/introduction/free-and-pro#usage-credits-on-the-free-plan) for how credits work.
 
-The rest of the synchronization is reserved for Pro. On Framer, it covers:
+On Framer, it covers:
 
-* [generate the palette documentation](https://docs.ui-color-palette.com/guides/generate-a-color-palette-documentation) in the document;
-* [export to code](../guides/export-a-color-palette-to-code.md), limited to CSS, SCSS, Less, Tailwind (v3 and v4), and JSON tokens (native and DTCG) — Framer doesn't support the Apple, Android, or spreadsheet formats available on Figma, Penpot, and Sketch.
+* [sync with the color styles](../guides/sync-a-color-palette-to-the-local-library.md): color styles (2 cdts per style) created, updated, or deleted;
+* [generate the palette documentation](https://docs.ui-color-palette.com/guides/generate-a-color-palette-documentation) in the document: 4, 6, or 8 cdts per source color and color mode for a simple palette, a detailed palette, or a color sheet;
+* [simulate the palette on a selection](../guides/simulate-a-color-palette-on-a-selection.md): 2 cdts per layer whose color actually changes.
 
-[Simulating the palette on a selection](../guides/simulate-a-color-palette-on-a-selection.md) is also reserved for Pro.
+On `/pro`, credits are unlimited.
+
+[Export to code](../guides/export-a-color-palette-to-code.md) isn't paid in credits: it stays reserved for `/pro`. On Framer, it's limited to CSS, SCSS, Less, Tailwind (v3 and v4), and JSON tokens (native and DTCG) — no Apple, Android, or spreadsheet formats.

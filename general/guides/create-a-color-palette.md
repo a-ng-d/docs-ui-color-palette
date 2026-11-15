@@ -16,7 +16,7 @@ Creating a palette is a single step: whichever path you choose, you immediately 
 
 Click the `+` button in the `Palettes manager`. A new palette is created right away with default source colors (or with the colors of the filled layers selected on your canvas) and opened, so you can refine it immediately.
 
-Creating a palette is free. On the <mark style="color:yellow;">`/basic`</mark> plan, you can keep **1 palette** per page (Figma, Penpot) or per document (Sketch, Framer); upgrade to <mark style="color:yellow;">`/pro`</mark> for unlimited palettes. See [Understanding free and Pro](../introduction/free-and-pro.md).
+Creating a palette is free. On the <mark style="color:yellow;">`/basic`</mark> plan, you can keep **3 palettes** per page (Figma, Penpot) or per document (Sketch, Framer); upgrade to <mark style="color:yellow;">`/pro`</mark> for unlimited palettes. See [Understanding free and Pro](../introduction/free-and-pro.md).
 
 {% hint style="info" %}
 Once the palette is open, you can:
@@ -37,6 +37,10 @@ On `AI Colors`, generate a color combination by entering a prompt or choosing a 
 
 {% hint style="info" %}
 Colors are adapted to their role — an `Alert` color will always be reddish. Generated colors are automatically named based on their appearance (e.g., Crimson Red).
+{% endhint %}
+
+{% hint style="info" %}
+On the <mark style="color:yellow;">`/basic`</mark> plan, each generation is paid with your monthly credits, based on the AI tokens it uses: 1 cdt per 40 tokens, output tokens counting four times — usually around 40 cdts. The estimate is shown on the `Generate colors` button. See [Understanding free and Pro](https://docs.ui-color-palette.com/introduction/free-and-pro#usage-credits-on-the-free-plan).
 {% endhint %}
 {% endstep %}
 
@@ -70,15 +74,15 @@ Each palette links to its original page on Color Hunt, and is automatically name
 ## Choose a lightness scale preset
 
 {% hint style="warning" %}
-* Named presets (Google, Frameworks, Atlassian, Adobe, and more) are only available on the <mark style="color:yellow;">`/pro`</mark> plan, except `Material 3` and `Tailwind`, which are free. The `Custom` sets are available on every plan.
-* You can add up to 6 stops in a `Custom` set on the <mark style="color:yellow;">`/basic`</mark> plan, and up to 24 on the <mark style="color:yellow;">`/pro`</mark> plan.
+* Named presets (Google, Frameworks, Atlassian, Adobe, and more) are only available on the <mark style="color:yellow;">`/pro`</mark> plan, except `Tailwind`, `Material Design`, `Spectrum 1`, and `Spectrum 1 Neutral`, which are free. The `Custom` sets are available on every plan.
+* You can add up to 8 stops in a `Custom` set on the <mark style="color:yellow;">`/basic`</mark> plan, and up to 24 on the <mark style="color:yellow;">`/pro`</mark> plan.
 {% endhint %}
 
 A preset contains a list of stops named from an established nomenclature. These presets are frameworks that can help you build a color scaling:
 
 * Google:
-  * `Material Design`, 10 stops, from 50 to 900・<mark style="color:yellow;">`/pro`</mark>
-  * `Material 3`, 13 stops, from 0 to 100
+  * `Material 3`, 13 stops, from 0 to 100・<mark style="color:yellow;">`/pro`</mark>
+  * Deprecated: `Material Design`, 10 stops, from 50 to 900
 * Frameworks:
   * `Tailwind`, 11 stops, from 50 to 950
   * `Ant Design`, 10 stops, from 1 to 10・<mark style="color:yellow;">`/pro`</mark>
@@ -89,14 +93,20 @@ A preset contains a list of stops named from an established nomenclature. These 
 * Atlassian・<mark style="color:yellow;">`/pro`</mark>:
   * `ADS Foundations`, 10 stops, from 100 to 1000
   * `ADS Foundations Neutral`, 12 stops, from 0 to 1100
-* Adobe・<mark style="color:yellow;">`/pro`</mark>:
-  * `Spectrum`, 13 stops, from 100 to 1300
-  * `Spectrum Neutral`, 11 stops, from 50 to 900
+* Adobe:
+  * `Spectrum 2`, 16 stops, from 100 to 1600・<mark style="color:yellow;">`/pro`</mark>
+  * `Spectrum 2 Neutral`, 13 stops, from 25 to 1000・<mark style="color:yellow;">`/pro`</mark>
+  * Deprecated: `Spectrum 1`, 13 stops, from 100 to 1300
+  * Deprecated: `Spectrum 1 Neutral`, 11 stops, from 50 to 900
 * More・<mark style="color:yellow;">`/pro`</mark>:
   * `Carbon`, 10 stops, from 10 to 100 (IBM)
   * `Base`, 8 stops, from 50 to 700 (Uber)
   * `Polaris`, 16 stops, from 1 to 16 (Shopify)
   * `Fluent`, 16 stops, from 10 to 160 (Microsoft)
+
+{% hint style="info" %}
+A preset is marked **Deprecated** when it follows an earlier version of its design system: `Material Design` has been superseded by `Material 3`, and `Spectrum 1` by `Spectrum 2`, which follows Adobe's current scale (16 stops for the colors, a gray from 25 to 1000). Deprecated presets stay available and keep working in your existing palettes; they are listed at the end of their family, under a `Deprecated` title.
+{% endhint %}
 
 Or make your own from 2 to 6 stops (24 in <mark style="color:yellow;">`/pro`</mark>) via the `Custom` set, through those naming conventions:
 
