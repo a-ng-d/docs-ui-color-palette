@@ -55,7 +55,7 @@ Specialized accessibility and quality auditor. Reads pre-computed WCAG and APCA 
 
 **Responsibilities**:
 
-* WCAG 2.1 and APCA contrast audits across all shade/text color pairs
+* WCAG 2.2 and APCA contrast audits across all shade/text color pairs
 * Global contrast score and risk level classification
 * Risky pair detection (fails AA, fails large text, borderline)
 * Actionable remediation recommendations (lightness adjustments, swap suggestions)

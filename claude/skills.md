@@ -69,7 +69,7 @@ A primitive palette is required. Run `scale-palette` first if `PaletteData` is n
 
 ## audit-palette
 
-Audit color pairs for WCAG 2.1 and APCA contrast compliance. Reads pre-computed scores from `get_palette` output — no recalculation needed.
+Audit color pairs for WCAG 2.2 and APCA contrast compliance. Reads pre-computed scores from `get_palette` output — no recalculation needed.
 
 **Output**: per-shade pass/fail table, global contrast score, risky pair list, and remediation suggestions.
 
@@ -80,6 +80,25 @@ Audit color pairs for WCAG 2.1 and APCA contrast compliance. Reads pre-computed 
 
 {% hint style="info" %}
 Themes must include `textColorsTheme: { lightColor: "#FFFFFF", darkColor: "#000000" }` for `textContrast` fields to be populated.
+{% endhint %}
+
+***
+
+## report-palette
+
+Generate a readability report of the palette as a single HTML document you can open, share, or print. This is the default preview after a palette is built.
+
+**Output**: for every theme, color, and shade — swatch, hex, value in the palette's color space (OKLCH, LCH…), WCAG 2.2 ratio and level for light and dark text, APCA Lc and recommended usage, readability score, best text color. A synthesis opens the document: verdict, global contrast score, WCAG AA and APCA pass rates, readability index, and the shades to avoid for text.
+
+**Arguments**: `[output-path]` — defaults to `<palette-name>-readability-report.html` in the current directory.
+
+```bash
+/ui-color-palette:report-palette
+/ui-color-palette:report-palette docs/brand-readability.html
+```
+
+{% hint style="info" %}
+Reuses the palette already in context — no extra API call. Requires `python3` on your machine. When Claude can publish pages, the report is published and you get a link instead of a file.
 {% endhint %}
 
 ***

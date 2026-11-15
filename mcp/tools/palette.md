@@ -120,6 +120,22 @@ Generate design tokens or design system variables from a palette in multiple out
 
 **Output color spaces:** `RGB`, `LCH`, `OKLCH`, `LAB`, `OKLAB`, `HSL`, `HSLUV`, `HSV`, `CMYK`, `HEX`, `P3`
 
+`colorSpace` applies to `css`, `scss`, `less` and `dtcg-tokens`. For `tailwind-v4`, `OKLCH` writes `--color-<color>-<stop>: oklch(…)`, transparency included, with the same notation as the CSS export; any other value, including the default `RGB`, keeps the HEX output. The other formats ignore it.
+
+**Semantic file**
+
+When `system` is provided, the semantics file references the primitives instead of repeating their values. Each reference uses the color names exactly as the primitives file is keyed, capitals and spaces included:
+
+| Format                | Reference to a primitive                                       |
+| --------------------- | -------------------------------------------------------------- |
+| `dtcg-tokens`         | `{Brand.600}`                                                  |
+| `style-dictionary-v3` | `{color.Brand.600}`                                            |
+| `universal-json`      | `Brand.600`                                                    |
+| `swift-ui`            | `Color.Token.Brand600`                                         |
+| `ui-kit`              | `UIColor.Token.Brand600`, from `UIColor.SemanticToken.<token>` |
+
+With several color modes, `dtcg-tokens` writes one semantics file per color mode, and `style-dictionary-v3` and `universal-json` write one block per color mode, with the mode in the reference (`{color.Brand.Light.600}`, `Light.Brand.600`), the same way the primitives file is keyed. The Style Dictionary v3 file then no longer has a base `semantic` block: it pointed to the default color mode, which isn't exported once custom modes exist.
+
 **Example prompt**
 
 > _"Export this palette as CSS custom properties in OKLCH."_
