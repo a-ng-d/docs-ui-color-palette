@@ -98,7 +98,7 @@ Generate a readability report of the palette as a single HTML document you can o
 ```
 
 {% hint style="info" %}
-Reuses the palette already in context — no extra API call. Requires `python3` on your machine. When Claude can publish pages, the report is published and you get a link instead of a file.
+Reuses the palette already in context — no extra API call. The file opens in any browser, offline. When Claude can publish pages, the report is published and you get a link instead of a file.
 {% endhint %}
 
 ***
