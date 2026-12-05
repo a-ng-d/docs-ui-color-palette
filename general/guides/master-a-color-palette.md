@@ -38,12 +38,12 @@ You can tweak a stop with more accuracy:
 
 ### Adjust the contrast ratio
 
-Instead of setting the lightness of each stop, you can set its target `Contrast ratio` (from 1 to 21) against the light or dark foreground color. The lightness of the stop is then recomputed until the ratio is met, and the other stops are adjusted to prevent any disharmonious scaling.
+Instead of setting the lightness of each stop, you can set its target `Contrast ratio` (from 1 to 21) against the light or dark foreground color, in the `Contrast ratio` section, right under `Lightness`. The lightness of the stop is then recomputed for the ratio, and the other stops are adjusted to prevent any disharmonious scaling.
 
-Both views edit the exact same scale: switch between `Lightness` and `Contrast ratio` at any time.
+The `Lightness` and `Contrast ratio` sections are shown one under the other and edit the exact same scale: a change in one moves the stops of the other.
 
 {% hint style="info" %}
-The `Contrast ratio` works very well with the [`HSLuv`](../glossary.md#hsluv) color space.
+The `Contrast ratio` works best with the [`HSLuv`](../glossary.md#hsluv) color space: there, each shade lands on its target ratio. In other color spaces, such as the default `OKLCH`, a shade can land away from the target, so check the ratio shown on it.
 {% endhint %}
 
 ### <i class="fa-lock">:lock:</i> Adjust the chroma
