@@ -41,7 +41,9 @@ The description of the `Source colors` is reworked and added to the description
 According to your Figma plan:
 
 * In Figma Starter, you cannot add more than 1 variable mode.
-* In Figma Professional and Organization, you cannot add more than 10 variable modes.
+* In Figma Professional, you cannot add more than 10 variable modes.
+* In Figma Organization, you cannot add more than 20 variable modes.
+* In Figma Enterprise, variable modes are unlimited with extended collections.
 
 Learn more by consulting [Figma pricing](https://www.figma.com/pricing/).
 {% endhint %}
