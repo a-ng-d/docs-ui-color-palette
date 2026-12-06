@@ -5,6 +5,8 @@ URLs) plus the docs URLs seen in Search Console. Each candidate that returns
 404 today gets the closest live page as destination.
 """
 import csv
+import glob
+import os
 import re
 import sys
 import urllib.request
@@ -47,6 +49,8 @@ def urls_for(path):
     p = "" if p == "README" else p
     parts = p.split("/", 1)
     head, rest = parts[0], (parts[1] if len(parts) > 1 else "")
+    if head == "redirects":  # this tooling folder, never published
+        return []
     if head in ("general",):
         return ["/" + rest]
     if head == "figma":  # Figma was the root space before 2026-09-21
@@ -168,6 +172,23 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
+def in_space_sources():
+    """Old URLs already redirected by a space's .gitbook.yaml."""
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    out = set()
+    for f in glob.glob(f"{root}/*/.gitbook.yaml"):
+        space = os.path.basename(os.path.dirname(f))
+        base = "" if space == "general" else "/" + space
+        block = False
+        for l in open(f):
+            if l.strip() and not l.startswith(" "):
+                block = l.startswith("redirects:")
+            elif block and ":" in l:
+                out.add(f"{base}/{l.split(':', 1)[0].strip()}")
+    return out
+
+
+IN_SPACE = in_space_sources()
 todo = sorted(c for c in cands if c not in live)
 with ThreadPoolExecutor(3) as ex:
     st = dict(zip(todo, ex.map(status_retry, todo)))
@@ -175,7 +196,7 @@ with ThreadPoolExecutor(3) as ex:
 rows, unresolved, other = [], [], []
 for s in todo:
     code = st[s]
-    if code == 404:
+    if code == 404 or (300 <= code < 400 and s in IN_SPACE):
         t = target(s)
         (rows if t else unresolved).append((s, t))
     elif code not in (200,):
