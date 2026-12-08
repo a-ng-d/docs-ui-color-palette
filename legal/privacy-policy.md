@@ -1,5 +1,5 @@
 ---
-description: 'Last updated: November 2, 2026'
+description: 'Last updated: December 8, 2026'
 icon: file-lock
 layout: editorial
 ---
@@ -52,6 +52,12 @@ We use **Sentry** for technical monitoring and error reporting, in order to dete
 
 Our website provides a support chat powered by **Tawk.to**. It is handled as a cookie and only activated with your consent. Messages you send through it, and any contact details you provide, are used to answer your request. See our [Cookie Policy](cookies-policy.md).
 
+### 2.9. AI Color Generation from a Prompt
+
+When you generate colors from a text description (for example the "generate from a prompt" feature, or the `generate_colors_from_prompt` tool of our MCP server used by the Claude plugin), the text you type is sent to our API, which forwards it to **Mistral AI** ([mistral.ai](https://mistral.ai)) through the Mistral API. A Mistral AI model writes the proposed colors, which we return to you. Only the text of your prompt is sent to Mistral AI, not your email address or account data. We do not store your prompt; our usage analytics only record that the feature was used, not what you typed. Mistral AI processes the prompt under its own terms and [privacy policy](https://legal.mistral.ai/terms/privacy-policy). Avoid entering personal or confidential information in a prompt.
+
+All other features (image color extraction, color harmonies, palette scaling, contrast audits, code generation) are computed by our own engine and do not send your data to an AI model.
+
 ## 3. Use of Information
 
 We use the collected information to:
@@ -68,7 +74,7 @@ We use the collected information to:
 
 We do not sell, trade, or rent your personal information to third parties without your explicit consent, except in the following cases:
 
-- With third-party service providers who assist us in providing our services, such as **Supabase** (account creation and palette data storage), **Polar** (subscription management and payment processing), **Mixpanel** (usage analytics), **Google Analytics** (web analytics), **Sentry** (technical monitoring and error reporting), **Tawk.to** (customer support), and **Anthropic** (Claude plugin distribution and AI-powered features).
+- With third-party service providers who assist us in providing our services, such as **Supabase** (account creation and palette data storage), **Polar** (subscription management and payment processing), **Mixpanel** (usage analytics), **Google Analytics** (web analytics), **Sentry** (technical monitoring and error reporting), **Tawk.to** (customer support), **Mistral AI** (generation of colors from a text prompt, see §2.9), and **Anthropic** (Claude plugin distribution).
 - To comply with legal obligations or respond to legitimate requests from public authorities.
 - To protect our rights, property, or safety, as well as that of our users or the public.
 
