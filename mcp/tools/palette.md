@@ -1,13 +1,13 @@
 ---
 description: >-
-  Tools for generating, previewing, and exporting color palettes — no
-  authentication required
+  Tools for generating and exporting color palettes — no authentication
+  required
 icon: palette
 ---
 
 # Palette tools
 
-These tools are available without authentication. They cover the full palette generation workflow: build → preview → export.
+These tools are available without authentication. They cover the full palette generation workflow: build → export.
 
 ***
 
@@ -142,31 +142,10 @@ With several color modes, `dtcg-tokens` writes one semantics file per color mode
 
 ***
 
-## preview\_palette
-
-Build a preview image URL from compact palette data and return it as a markdown image link. The image renders inline in Claude, Cursor, and other MCP clients.
-
-Call this after `get_palette` (with `compact: true`) to give the user an instant visual.
-
-**Input**
-
-| Parameter | Type    | Required | Description                                                                                        |
-| --------- | ------- | -------- | -------------------------------------------------------------------------------------------------- |
-| `cells`   | `array` | Yes      | Compact palette cells from `get_palette`. Each cell must have `theme`, `color`, `shade`, and `hex` |
-
-**Output**
-
-A markdown image link:
-
-```markdown
-![palette preview](https://api.ui-color-palette.com/v1/preview?data=...)
-```
-
-**Typical workflow**
+## Typical workflow
 
 ```
 1. create_color_harmony         →  source colors
 2. get_palette (compact: true)  →  shade rows
-3. preview_palette              →  inline image
-4. generate_code                →  CSS / tokens
+3. generate_code                →  CSS / tokens
 ```

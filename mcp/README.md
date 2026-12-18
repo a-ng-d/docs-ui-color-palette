@@ -28,7 +28,6 @@ The server runs on [Cloudflare Workers](https://workers.cloudflare.com) with dur
 | [`create_color_harmony`](tools/palette.md#create_color_harmony)               | Generate color harmonies from a base color                             |
 | [`extract_dominant_colors`](tools/palette.md#extract_dominant_colors)         | Extract dominant colors from an image URL                              |
 | [`generate_code`](tools/palette.md#generate_code)                             | Export palette tokens in CSS, SCSS, Tailwind, Swift, and more          |
-| [`preview_palette`](tools/palette.md#preview_palette)                         | Render a palette as an inline image                                    |
 
 ### Community tools — authentication required
 
@@ -165,6 +164,6 @@ Community tools require a UI Color Palette account. The server implements OAuth 
 
 Ask your AI assistant:
 
-> _"Generate a Tailwind palette from a deep forest green (#2D6A4F), light and dark themes, and show me a preview."_
+> _"Generate a Tailwind palette from a deep forest green (#2D6A4F), light and dark themes, and show me the shades."_
 
-The assistant will call `get_palette`, then `preview_palette` to render the result inline.
+The assistant will call `get_palette`, then show the shades in the conversation.
