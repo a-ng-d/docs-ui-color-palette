@@ -18,7 +18,7 @@ Generate source colors to seed a palette. Supports four modes:
 | Mode            | How to invoke                                                   | What happens                                                                       |
 | --------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | **Image**       | Pass a public image URL                                         | Extracts dominant colors using k-means clustering                                  |
-| **Prompt**      | Describe a mood or brand in natural language                    | Generates colors via Mistral AI                                                    |
+| **Prompt**      | Describe a mood or brand in natural language                    | Claude proposes the colors from your description (no third-party AI model)        |
 | **Harmony**     | Pass a base hex color and an optional harmony type              | Derives complementary, analogous, triadic, tetradic, compound, or square harmonies |
 | **Design tool** | No argument — select layers in Figma, Penpot, Sketch, or Framer | Extracts fill colors from the current selection via MCP                            |
 

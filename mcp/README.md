@@ -28,7 +28,6 @@ The server runs on [Cloudflare Workers](https://workers.cloudflare.com) with dur
 | [`create_color_harmony`](tools/palette.md#create_color_harmony)               | Generate color harmonies from a base color                             |
 | [`extract_dominant_colors`](tools/palette.md#extract_dominant_colors)         | Extract dominant colors from an image URL                              |
 | [`generate_code`](tools/palette.md#generate_code)                             | Export palette tokens in CSS, SCSS, Tailwind, Swift, and more          |
-| [`generate_colors_from_prompt`](tools/palette.md#generate_colors_from_prompt) | Generate source colors from a natural language description             |
 | [`preview_palette`](tools/palette.md#preview_palette)                         | Render a palette as an inline image                                    |
 
 ### Community tools — authentication required

@@ -142,24 +142,6 @@ With several color modes, `dtcg-tokens` writes one semantics file per color mode
 
 ***
 
-## generate\_colors\_from\_prompt
-
-Generate source colors from a natural language description using AI (Mistral). Returns colors ready to use as input for `get_palette`.
-
-**Input**
-
-| Parameter | Type     | Required | Description                                            |
-| --------- | -------- | -------- | ------------------------------------------------------ |
-| `prompt`  | `string` | Yes      | Description of the desired palette, max 500 characters |
-
-**Example prompts**
-
-> _"A warm sunset palette with oranges and pinks"_
->
-> _"A corporate SaaS palette — trustworthy blues and neutral greys"_
-
-***
-
 ## preview\_palette
 
 Build a preview image URL from compact palette data and return it as a markdown image link. The image renders inline in Claude, Cursor, and other MCP clients.
@@ -183,7 +165,7 @@ A markdown image link:
 **Typical workflow**
 
 ```
-1. generate_colors_from_prompt  →  source colors
+1. create_color_harmony         →  source colors
 2. get_palette (compact: true)  →  shade rows
 3. preview_palette              →  inline image
 4. generate_code                →  CSS / tokens

@@ -39,7 +39,6 @@ The token is read from the `Authorization` header on the `/mcp` request and stor
 | `create_color_harmony`        | No            |
 | `extract_dominant_colors`     | No            |
 | `generate_code`               | No            |
-| `generate_colors_from_prompt` | No            |
 | `preview_palette`             | No            |
 | `list_published_palettes`     | No            |
 | `list_my_published_palettes`  | **Yes**       |

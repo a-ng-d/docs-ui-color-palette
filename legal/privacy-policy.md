@@ -1,5 +1,5 @@
 ---
-description: 'Last updated: December 8, 2026'
+description: 'Last updated: December 18, 2026'
 icon: file-lock
 layout: editorial
 ---
@@ -54,7 +54,9 @@ Our website provides a support chat powered by **Tawk.to**. It is handled as a c
 
 ### 2.9. AI Color Generation from a Prompt
 
-When you generate colors from a text description (for example the "generate from a prompt" feature, or the `generate_colors_from_prompt` tool of our MCP server used by the Claude plugin), the text you type is sent to our API, which forwards it to **Mistral AI** ([mistral.ai](https://mistral.ai)) through the Mistral API. A Mistral AI model writes the proposed colors, which we return to you. Only the text of your prompt is sent to Mistral AI, not your email address or account data. We do not store your prompt; our usage analytics only record that the feature was used, not what you typed. Mistral AI processes the prompt under its own terms and [privacy policy](https://legal.mistral.ai/terms/privacy-policy). Avoid entering personal or confidential information in a prompt.
+When you generate colors from a text description with the "generate from a prompt" feature, the text you type is sent to our API, which forwards it to **Mistral AI** ([mistral.ai](https://mistral.ai)) through the Mistral API. A Mistral AI model writes the proposed colors, which we return to you. Only the text of your prompt is sent to Mistral AI, not your email address or account data. We do not store your prompt; our usage analytics only record that the feature was used, not what you typed. Mistral AI processes the prompt under its own terms and [privacy policy](https://legal.mistral.ai/terms/privacy-policy). Avoid entering personal or confidential information in a prompt.
+
+Our MCP server and Claude plugin do not use this feature: when you describe a palette in words in Claude, Claude proposes the colors itself, and nothing is sent to Mistral AI.
 
 All other features (image color extraction, color harmonies, palette scaling, contrast audits, code generation) are computed by our own engine and do not send your data to an AI model.
 
