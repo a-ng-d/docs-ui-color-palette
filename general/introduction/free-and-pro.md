@@ -60,7 +60,7 @@ You pay for what an action actually produces, not a flat fee: a small palette or
 | Update a document, or switch its view                                                      | each source color regenerated                                      | same as its type    |
 | Simulate the palette on a selection                                                        | each layer whose color actually changed                            | 2 cdts              |
 | Copy the hexadecimal code of a shade or tint                                               | each copy                                                         | 2 cdts              |
-| [Generate colors with AI](../guides/create-a-color-palette.md#generate-colors-with-ai)     | the AI tokens used, output tokens counting four times              | 1 cdt per 40 tokens |
+| [Generate colors with AI](../guides/create-a-color-palette.md#generate-colors-with-ai)     | the AI tokens used, output tokens counting four times              | 1 cdt per 60 tokens |
 
 For example, with a palette of 5 source colors, 6 stops, and a single color mode:
 
@@ -68,7 +68,7 @@ For example, with a palette of 5 source colors, 6 stops, and a single color mode
 * generating a simple palette lays out 5 colors: **20 cdts** (40 for a color sheet);
 * simulating the palette on a selection where 40 layers change color: **80 cdts**;
 * copying 5 hexadecimal codes: **10 cdts**;
-* an AI generation usually costs around **40 cdts**.
+* an AI generation usually costs around **31 cdts**.
 
 How it works:
 

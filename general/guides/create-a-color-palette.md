@@ -40,7 +40,7 @@ Colors are adapted to their role — an `Alert` color will always be reddish. Ge
 {% endhint %}
 
 {% hint style="info" %}
-On the <mark style="color:yellow;">`/basic`</mark> plan, each generation is paid with your monthly credits, based on the AI tokens it uses: 1 cdt per 40 tokens, output tokens counting four times — usually around 40 cdts. The estimate is shown on the `Generate colors` button. See [Understanding free and Pro](https://docs.ui-color-palette.com/introduction/free-and-pro#usage-credits-on-the-free-plan).
+On the <mark style="color:yellow;">`/basic`</mark> plan, each generation is paid with your monthly credits, based on the AI tokens it uses: 1 cdt per 60 tokens, output tokens counting four times — usually around 31 cdts. The estimate is shown on the `Generate colors` button. See [Understanding free and Pro](https://docs.ui-color-palette.com/introduction/free-and-pro#usage-credits-on-the-free-plan).
 {% endhint %}
 {% endstep %}
 
