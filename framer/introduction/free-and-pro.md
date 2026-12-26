@@ -27,7 +27,7 @@ Syncing with your Framer library, generating the palette documentation, and simu
 
 On Framer, it covers:
 
-* [sync with the color styles](../guides/sync-a-color-palette-to-the-local-library.md): color styles (2 cdts per style) created, updated, or deleted;
+* [sync with the color styles](../guides/sync-a-color-palette-to-the-local-library.md): color styles (3 cdts per style) created, updated, or deleted;
 * [generate the palette documentation](https://docs.ui-color-palette.com/guides/generate-a-color-palette-documentation) in the document: 4, 6, or 8 cdts per source color and color mode for a simple palette, a detailed palette, or a color sheet;
 * [simulate the palette on a selection](../guides/simulate-a-color-palette-on-a-selection.md): 2 cdts per layer whose color actually changes.
 

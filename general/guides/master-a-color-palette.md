@@ -17,7 +17,7 @@ Use the `Preview` to observe and manage the color scaling in real-time. You can:
 
 * Adjust the view's height by grabbing the top edge
 * Expand and collapse the view
-* Copy the hexadecimal code of a shade/tint
+* Copy the hexadecimal code of a shade/tint (2 cdts per copy on the `/basic` plan)
 {% endhint %}
 
 ### Adjust the lightness

@@ -13,14 +13,13 @@ This applies the same way on every surface — Figma, Penpot, Sketch, Framer, an
 On the free `/basic` plan, you can:
 
 * create palettes, import them from Coolors, Realtime Colors, or Color Hunt, extract colors from an image, and build color harmonies — at no cost;
-* generate colors with AI, sync the palette with your tokens, variables, and styles, generate its documentation, and simulate it on a selection — with your monthly credits (see [Usage](#usage-credits-on-the-free-plan) below);
+* generate colors with AI, sync the palette with your tokens, variables, and styles, generate its documentation, simulate it on a selection, and copy the hexadecimal code of a shade or tint — with your monthly credits (see [Usage](#usage-credits-on-the-free-plan) below);
 * preview the color modes — light, dark, and color-blindness variants — with a call to action to create one;
 * preview the full palette (six steps, five source colors) from the AI, Image Palette, color wheel, and exploration tools before creating it;
 * use the LCH, OKLCH, and HSL color spaces, chroma velocity, the protanomaly vision simulation, and foreground colors;
 * see the WCAG 2.1 and APCA score of every shade;
 * adjust the lightness and the contrast ratio of the scale, and use the alpha mode;
 * start from the Tailwind, Material Design, Spectrum 1, and Spectrum 1 Neutral presets;
-* copy the hexadecimal code of a shade or tint;
 * publish palettes to the community;
 * export to CSS.
 
@@ -46,32 +45,34 @@ This follows each platform's own document model rather than being an arbitrary c
 
 ## Usage — credits on the free plan
 
-The actions that write something durable into your file, or that call the AI, are paid for in **credits**, shown as **cdts**. On `/basic`, you get **500 cdts every month**; on `/pro`, credits are **unlimited** and none of this applies.
+The actions that write something durable into your file, that call the AI, or that copy a hexadecimal code are paid for in **credits**, shown as **cdts**. On `/basic`, you get **100 cdts every month**; on `/pro`, credits are **unlimited** and none of this applies.
 
 You pay for what an action actually produces, not a flat fee: a small palette or a small selection costs little, a large one costs more.
 
 | Action                                                                                     | What is counted                                                   | Cost                |
 | ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- | ------------------- |
-| [Sync with styles](../guides/sync-a-color-palette-to-the-local-library.md)                 | each style created, updated, or deleted                            | 2 cdts              |
-| [Sync with variables](../guides/sync-a-color-palette-to-the-local-library.md)              | each variable, in each mode, created or updated                    | 4 cdts              |
-| [Sync with tokens](../guides/sync-a-color-palette-to-the-local-library.md) (Penpot)        | each token created, updated, or deleted                            | 4 cdts              |
+| [Sync with styles](../guides/sync-a-color-palette-to-the-local-library.md)                 | each style created, updated, or deleted                            | 3 cdts              |
+| [Sync with variables](../guides/sync-a-color-palette-to-the-local-library.md)              | each variable, in each mode, created or updated                    | 3 cdts              |
+| [Sync with tokens](../guides/sync-a-color-palette-to-the-local-library.md) (Penpot)        | each token created, updated, or deleted                            | 3 cdts              |
 | [Generate a simple palette](../guides/generate-a-color-palette-documentation.md)           | each source color, in each color mode, laid out in the document    | 4 cdts              |
 | [Generate a detailed palette](../guides/generate-a-color-palette-documentation.md)         | each source color, in each color mode, laid out in the document    | 6 cdts              |
 | [Generate a color sheet](../guides/generate-a-color-palette-documentation.md)              | each source color, in each color mode, laid out in the document    | 8 cdts              |
 | Update a document, or switch its view                                                      | each source color regenerated                                      | same as its type    |
 | Simulate the palette on a selection                                                        | each layer whose color actually changed                            | 2 cdts              |
+| Copy the hexadecimal code of a shade or tint                                               | each copy                                                         | 2 cdts              |
 | [Generate colors with AI](../guides/create-a-color-palette.md#generate-colors-with-ai)     | the AI tokens used, output tokens counting four times              | 1 cdt per 40 tokens |
 
-For example, with a palette of 6 source colors, 10 stops, and 2 color modes:
+For example, with a palette of 5 source colors, 6 stops, and a single color mode:
 
-* a first sync with styles writes 120 styles: **240 cdts**; syncing again after editing 2 colors only counts the styles of those 2 colors; syncing again with nothing changed costs **0**;
-* generating a simple palette lays out 12 colors: **48 cdts** (96 for a color sheet);
+* a first sync with styles writes 30 styles: **90 cdts**; syncing again after editing 2 colors only counts the styles of those 2 colors; syncing again with nothing changed costs **0**;
+* generating a simple palette lays out 5 colors: **20 cdts** (40 for a color sheet);
 * simulating the palette on a selection where 40 layers change color: **80 cdts**;
+* copying 5 hexadecimal codes: **10 cdts**;
 * an AI generation usually costs around **40 cdts**.
 
 How it works:
 
-* **Before** an action, its button or menu item shows an estimate — for example `≈ 48 cdts`. If your balance is lower than the estimate, the action is locked and you can upgrade to `/pro`.
+* **Before** an action, its button or menu item shows an estimate — for example `≈ 20 cdts`. If your balance is lower than the estimate, the action is locked and you can upgrade to `/pro`.
 * **After** the action, the real cost is charged, and your balance counts down at the bottom of the plugin. Only what actually changed is counted: an up-to-date style, an unchanged layer, or a failed action costs nothing.
 * An action that has started always completes. If it costs more than your remaining balance, your balance drops to 0 — never below — and stays there until the next renewal.
 * Your credits renew **every month**; the date of the next renewal is shown in the plan details, at the bottom of the plugin. Unused credits don't carry over.
