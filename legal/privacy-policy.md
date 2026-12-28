@@ -1,5 +1,5 @@
 ---
-description: 'Last updated: December 18, 2026'
+description: 'Last updated: December 28, 2026'
 icon: file-lock
 layout: editorial
 ---
@@ -60,12 +60,18 @@ Our MCP server and Claude plugin do not use this feature: when you describe a pa
 
 All other features (image color extraction, color harmonies, palette scaling, contrast audits, code generation) are computed by our own engine and do not send your data to an AI model.
 
+### 2.10. Emails and Newsletter
+
+We use **Resend** ([resend.com](https://resend.com)) to send emails related to your account and our newsletter. The newsletter covers news, updates, and offers about UI Color Palette and our related products, such as Unoff. For this purpose, we share your email address, your name, and your plan status (free or paid) with Resend, which may process them in the United States (see §8).
+
+You can unsubscribe from the newsletter at any time, using the link included in every issue or by writing to [privacy@ui-color-palette.com](mailto:privacy@ui-color-palette.com). Unsubscribing does not affect your account or your access to our services.
+
 ## 3. Use of Information
 
 We use the collected information to:
 
 - Provide and improve our services.
-- Communicate with you regarding our services, updates, and promotions.
+- Communicate with you regarding our services, updates, and promotions, including through our newsletter (see §2.10).
 - Analyze the usage of our service to enhance the user experience.
 - Ensure the security of our service and protect against fraudulent activities.
 - Monitor technical performance and fix errors.
@@ -76,7 +82,7 @@ We use the collected information to:
 
 We do not sell, trade, or rent your personal information to third parties without your explicit consent, except in the following cases:
 
-- With third-party service providers who assist us in providing our services, such as **Supabase** (account creation and palette data storage), **Polar** (subscription management and payment processing), **Mixpanel** (usage analytics), **Google Analytics** (web analytics), **Sentry** (technical monitoring and error reporting), **Tawk.to** (customer support), **Mistral AI** (generation of colors from a text prompt, see §2.9), and **Anthropic** (Claude plugin distribution).
+- With third-party service providers who assist us in providing our services, such as **Supabase** (account creation and palette data storage), **Polar** (subscription management and payment processing), **Mixpanel** (usage analytics), **Google Analytics** (web analytics), **Sentry** (technical monitoring and error reporting), **Tawk.to** (customer support), **Resend** (account emails and newsletter, see §2.10), **Mistral AI** (generation of colors from a text prompt, see §2.9), and **Anthropic** (Claude plugin distribution).
 - To comply with legal obligations or respond to legitimate requests from public authorities.
 - To protect our rights, property, or safety, as well as that of our users or the public.
 
@@ -88,7 +94,7 @@ In accordance with data protection regulations, you have the following rights:
 - **Right to Rectification**: You may request the correction of any inaccurate personal information.
 - **Right to Erasure**: You may request the deletion of your personal information. Note that if you have shared a palette via a link or published it to the community (see §2.6), we cannot recall or erase copies of that link or data already held by third parties who received it — erasure applies to what we hold on our own systems.
 - **Right to Portability**: You may request to receive your personal information in a structured, machine-readable format.
-- **Right to Object**: You may object to the processing of your personal information for legitimate reasons.
+- **Right to Object**: You may object to the processing of your personal information for legitimate reasons. You may object to receiving our newsletter and promotional emails at any time, without giving a reason.
 
 To exercise these rights, please contact us at: [privacy@ui-color-palette.com](mailto:privacy@ui-color-palette.com).
 
